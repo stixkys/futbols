@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="lv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Futbols | Spēles un rezultāti</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="top-header">
+            <a class="brand" href="index.html">
+                <img src="KITTYCAR-removebg-preview.png" alt="Futbola e" class="speles-logo">
+                <span>Futbols</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Sākums</a>
+                <div class="dropdown">
+                    <a href="futbols.html">Par futbolu</a>
+                    <div class="dropdown-contents">
+                        <a href="futbols.html#vesture">Vēsture</a>
+                        <a href="futbols.html#noteikumi">Noteikumi</a>
+                        <a href="inventars.html">Inventārs</a>
+                    </div>
+                </div>
+                <a href="speletaji.html">Spēlētāji</a>
+                <a class="aktivs-link" href="speles.html">Spēles</a>
+                <a href="par-mums.html">Par mums</a>
+            </nav>
+        </header>
+        <main class="galvenais-part">
+            <section class="content-sekcija lapas-intro">
+                <p class="eyebrow">Spēles</p>
+                <h1 class="lapas-title">Spēles un rezultāti</h1>
+                <p>Šeit var apskatīt komandu spēles un to rezultātus.</p>
+            </section>
+            <section class="content-sekcija">
+                <div class="info-kaste">
+                    <h2>Par spēli</h2>
+                    <p>Futbolā svarīga ir komandas sadarbība, ātra domāšana un prasme pieņemt lēmumus.</p>
+                </div>
+                <h2 class="sekcijas-heading">Spēļu rezultāti</h2>
+                <div class="speles-josla">
+                    <button id="iepriekseja-spele" class="bultina-poga" type="button" aria-label="Iepriekšējā spēle">&lt;</button>
+                    <div class="speles-info">
+                        <p class="liga-nosaukums">Spēļu rezultāti</p>
+                        <p id="speles-karta">1. kārta</p>
+                        <p id="speles-datums">2026-11-15 | 15:00</p>
+                        <p id="speles-vieta">Aizputes stadions</p>
+                    </div>
+                    <div class="speles-rezultats">
+                        <div class="komanda-bloks">
+                            <img src="KITTYCAR-removebg-preview.png" alt="FK Sticky">
+                            <p>FK Sticky</p>
+                        </div>
+                        <div class="rezultats-skaitli">
+                            <h3 id="rezultats-teksts">3 : 1</h3>
+                        </div>
+                        <div class="komanda-bloks">
+                            <img id="pretinieka-logo" src="rfs-logo.png" alt="RFS">
+                            <p id="pretinieka-nosaukums">RFS</p>
+                        </div>
+                    </div>
+                    <button id="nakama-spele" class="bultina-poga" type="button" aria-label="Nākamā spēle">&gt;</button>
+                </div>
+            </section>
+        </main>
+        <footer class="lapas-footer">Futbols · Spēles un rezultāti</footer>
+        <script src="script.js">
+        </script>
+    </body>
+</html>
